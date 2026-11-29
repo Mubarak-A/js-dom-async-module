@@ -8,7 +8,7 @@
 
 for (let i = 1; i <= 6; i++) {
   document
-    .querySelector(`#todolist_item${i}`)
+    .querySelector(`#todolist_item${i}_input`)
     .addEventListener("click", function () {
       document
         .querySelector(`#todolist_item${i}`)

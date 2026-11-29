@@ -57,6 +57,7 @@ body {
 
 input {
   opacity: 0;
+  display: none;
 }
 
 .todolist_item {
@@ -67,10 +68,16 @@ input {
 .todolist_activeitem {
   color: black;
   opacity: 1;
+  display: flex;
 }
 
 #todocontainer {
   display: flex;
   flex-direction: column;
   row-gap: 25px;
+}
+
+.checkbox_container {
+  width: 20px;
+  height: 20px;
 }
